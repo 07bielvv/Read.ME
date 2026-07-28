@@ -104,16 +104,6 @@ Environmental monitoring using Edge Computing and IoT.
 
 ---
 
-### 💈 Barber Booking System
-
-Responsive Web Application.
-
----
-
-### 🎮 Gamer Store
-
-Front-end E-commerce.
-
 ---
 
 ### 🤖 Arduino + Wokwi
